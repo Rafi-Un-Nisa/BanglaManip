@@ -30,7 +30,7 @@
 | [`05_Results/`](05_Results/) | [`consolidated_comparison_1293.csv`](05_Results/consolidated_comparison_1293.csv), [`historical_400_vs_expanded_1293.csv`](05_Results/historical_400_vs_expanded_1293.csv), [`error_analysis_1293.md`](05_Results/error_analysis_1293.md), baseline/fine-tuning CSVs, saved models & embeddings | Phases 2–4 |
 | [`06_Visualizations/`](06_Visualizations/) | `model_comparison_macro_f1_1293.png`, `loss_and_f1_curves_1293.png`, `confusion_matrices_1293.png`, `dev_vs_test_generalization_1293.png` | Phase 4 |
 | [`07_Paper/`](07_Paper/) | [`main.tex`](07_Paper/main.tex), [`custom.bib`](07_Paper/custom.bib), `IEEEtran.cls`, `figures/*.png`, [`final_research_audit_report.md`](07_Paper/final_research_audit_report.md), [`README.md`](07_Paper/README.md) *(compile `BanglaManip_1293_Overleaf.zip` on Overleaf)* | Phase 5 |
-| [`08_Viva_Preparation/`](08_Viva_Preparation/) | [`01_Concept_Guide_Simple_English.md`](08_Viva_Preparation/01_Concept_Guide_Simple_English.md), [`02_Viva_35_Questions_and_Honest_Answers.md`](08_Viva_Preparation/02_Viva_35_Questions_and_Honest_Answers.md), [`03_Presentation_Script_and_Cheat_Sheet.md`](08_Viva_Preparation/03_Presentation_Script_and_Cheat_Sheet.md) | Phase 6 |
+
 
 ---
 
