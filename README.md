@@ -2,7 +2,7 @@
 
 **Authors:** Rafi Unnecha, Tasnia Amin Samia, Hrishika Dhar Tisha, Antu Chowdhury  
 **Affiliation:** Department of Computer Science and Engineering, East Delta University, Chattogram, Bangladesh  
-**Status:** Phases 0–6 Complete (`1,293` Conversations / `7,910` Labeled Turns) — Overleaf LaTeX Package & Viva Guide Ready
+**Status:** Phases 0 – 6 Complete (`1,293` Conversations / `7,910` Labeled Turns) — Overleaf LaTeX Package & Viva Guide Ready
 
 ---
 
