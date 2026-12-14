@@ -77,4 +77,4 @@ All original project files in the parent folder (`c:\Users\Rafu\Downloads\manipu
 5. **Phase 4 (Completed):** Consolidated evaluation, `400` vs. `1,293` comparison, overfitting & source-error analysis, and 4 publication figures (`05_Results/` + `06_Visualizations/`).
 6. **Pre-Phase 5 Audit (Completed):** 8-point verification (`final_research_audit_report.md`: `5 PASS`, `3 WARNING`, `0 FAIL`).
 7. **Phase 5 (LaTeX & Overleaf ZIP Complete — Compile PDF on Overleaf):** Final IEEE paper in `Research/07_Paper/` (`BanglaManip_1293_Overleaf.zip`).
-8. **Phase 6 (Completed):** Beginner-friendly Viva Preparation guide (`Research/08_Viva_Preparation/`).
+
