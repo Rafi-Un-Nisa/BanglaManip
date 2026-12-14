@@ -42,7 +42,7 @@ All original project files in the parent folder (`c:\Users\Rafu\Downloads\manipu
 | Conversation | TF-IDF + LR | `0.6720` | `73.66%` | `0.7202` | `(46, 18, 31, 91)` |
 | Conversation | **Frozen BanglaBERT + LR (`C=0.01`)** | **`0.7305`** | **`80.11%`** | **`0.7788`** | **`(45, 19, 18, 104)`** |
 | Conversation | Frozen BanglaBERT + `LinearSVC` (`C=0.001`) | `0.7305` | `79.03%` | `0.7702` | `(46, 18, 21, 101)` |
-| Conversation | Fine-Tuned BanglaBERT (`ep=4`) | `0.7247` | `77.42%` | `0.7534` | `(45, 19, 23, 99)` |
+| CONVERSATION | Fine-Tuned BanglaBERT (`ep=4`) | `0.7247` | `77.42%` | `0.7534` | `(45, 19, 23, 99)` |
 | Turn Target-only | TF-IDF + LR | `0.6876` | `71.71%` | `0.6844` | `(573, 168, 144, 218)` |
 | Turn Target-only | Frozen BanglaBERT + LR (`C=0.01`) | `0.7078` | `74.16%` | `0.7262` | `(540, 201, 84, 278)` |
 | Turn Target-only | Frozen BanglaBERT + `LinearSVC` (`C=0.001`) | `0.7050` | `73.62%` | `0.7216` | `(532, 209, 82, 280)` |
